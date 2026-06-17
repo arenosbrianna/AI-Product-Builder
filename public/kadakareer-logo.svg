@@ -1,0 +1,27 @@
+<svg viewBox="0 0 1024 256" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+  <!-- Yellow Star -->
+  <path d="M117 50L130 85L167 85L138 110L151 145L117 120L83 145L96 110L67 85L104 85Z" fill="#FCD34D"/>
+  
+  <!-- Blue Hand -->
+  <g fill="#1E40AF">
+    <!-- Thumb -->
+    <path d="M55 95C55 85 65 80 75 80C80 80 85 85 85 90L85 130C85 145 75 155 65 155C50 155 45 145 45 130L45 115C45 100 50 95 55 95Z"/>
+    
+    <!-- Index -->
+    <path d="M95 70C95 60 105 55 115 55C120 55 125 60 125 65L125 155C125 170 115 180 105 180C90 180 85 170 85 155L85 80C85 75 90 70 95 70Z"/>
+    
+    <!-- Middle -->
+    <path d="M135 60C135 50 145 45 155 45C160 45 165 50 165 55L165 155C165 170 155 180 145 180C130 180 125 170 125 155L125 70C125 65 130 60 135 60Z"/>
+    
+    <!-- Ring -->
+    <path d="M175 75C175 65 185 60 195 60C200 60 205 65 205 70L205 150C205 165 195 175 185 175C170 175 165 165 165 150L165 85C165 80 170 75 175 75Z"/>
+  </g>
+  
+  <!-- Yellow dots -->
+  <circle cx="65" cy="170" r="8" fill="#FCD34D"/>
+  <circle cx="85" cy="190" r="6" fill="#FCD34D"/>
+  <circle cx="105" cy="200" r="5" fill="#FCD34D"/>
+  
+  <!-- Text: KadaKareer -->
+  <text x="240" y="140" font-family="Arial, sans-serif" font-size="120" font-weight="bold" fill="#1E40AF">KadaKareer</text>
+</svg>
